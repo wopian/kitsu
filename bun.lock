@@ -27,7 +27,7 @@
         "@bjornharrtell/json-api": "7.0.0",
         "devour-client": "3.2.0",
         "fetchja": "3.2.0",
-        "jsona": "1.14.0",
+        "jsona": "1.14.4",
         "kitsu": "workspace:*",
         "kitsu-core": "workspace:*",
         "kitsu-native": "workspace:*",
@@ -635,7 +635,7 @@
 
     "json5": ["json5@2.2.3", "", { "bin": { "json5": "lib/cli.js" } }, "sha512-XmOWe7eyHYH14cLdVPoyg+GOH3rYX++KpzrylJwSW98t3Nk+U8XOl8FWKOgwtzdb8lXGf6zYwDUzeHMWfxasyg=="],
 
-    "jsona": ["jsona@1.14.0", "", {}, "sha512-MHtdziqemqjG4KBsFG60cITQjIOZg7xw3gJ9+Hb4tSfMewKmHstbbXM8CX291A7CdUeuSU5slu6WfHNTeOgWOg=="],
+    "jsona": ["jsona@1.14.4", "", {}, "sha512-gWQeoTO+abkSMWN0lQB03R8QgR6jtAbZIqa6HwxdrAdRaA0nU7M5lEDRB1LmUMiR5MwqvATmZAmH5cYI3yl8Gg=="],
 
     "jsonfile": ["jsonfile@6.2.1", "", { "dependencies": { "universalify": "^2.0.0" }, "optionalDependencies": { "graceful-fs": "^4.1.6" } }, "sha512-zwOTdL3rFQ/lRdBnntKVOX6k5cKJwEc1HdilT71BWEu7J41gXIB2MRp+vxduPSwZJPWBxEzv4yH1wYLJGUHX4Q=="],
 
