@@ -10,7 +10,7 @@
     "@bjornharrtell/json-api": "7.0.0",
     "devour-client": "3.2.0",
     "fetchja": "3.2.0",
-    "jsona": "1.14.0",
+    "jsona": "1.14.4",
     "kitsu": "workspace:*",
     "kitsu-core": "workspace:*",
     "kitsu-native": "workspace:*",
