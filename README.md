@@ -69,13 +69,13 @@ Each scenario has its own table. Bold rows mark the fastest library per runtime,
 
 Reproduce: `bun run build && bun run benchmark`. Quick check: `bun run benchmark:smoke`.
 
-[CI run and raw results](https://github.com/wopian/kitsu/actions/runs/51071900231)
+[CI run and raw results](https://github.com/wopian/kitsu/actions/runs/51350130892)
 
-### bun 1\.4\.5
+### bun 1\.5\.0
 
-Measured commit: `c1e0d51265f520782652db26b63d07383314704d`. Runner: linux x64, AMD EPYC 9V74 80-Core Processor.
+Measured commit: `5c10121ffafe28512e018e680cae532210d60406`. Runner: linux x64, Intel\(R\) Xeon\(R\) 6975P-C.
 
-Built package fingerprint: `db4230bcf5a27f7fd8b9b04f236ae2fcbf985baf56640bbd3d3046360d007e12`.
+Built package fingerprint: `fd3e517dbf0eca842219e265a7d91def44bedf314bcce5a4ca21076b28768db7`.
 
 Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fetchja 3\.2\.0, devour 3\.2\.0, @bjornharrtell/json-api 7\.0\.0, yayson 4\.4\.0, jsona 1\.14\.4, ts-japi 1\.12\.8.
 
@@ -87,140 +87,140 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 1,187,499 | 1x |  |
-| **devour** | **1,499,513** | **1.26x faster** |  |
-| yayson | 775,747 | 1.53x slower |  |
-| jsona | 841,165 | 1.41x slower |  |
+| kitsu-core | 2,314,176 | 1x |  |
+| **devour** | **3,209,449** | **1.39x faster** |  |
+| yayson | 1,529,399 | 1.51x slower |  |
+| jsona | 1,357,250 | 1.71x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### small-links-only
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 866,254 | 1x |  |
-| **devour** | **913,585** | **1.05x faster** |  |
-| yayson | 525,703 | 1.65x slower |  |
-| jsona | 535,668 | 1.62x slower |  |
+| kitsu-core | 1,787,491 | 1x |  |
+| **devour** | **1,885,403** | **1.05x faster** |  |
+| yayson | 1,193,616 | 1.5x slower |  |
+| jsona | 1,198,889 | 1.49x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### small-relationships
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **325,760** | **1x** |  |
-| devour | 291,854 | 1.12x slower |  |
-| yayson | 238,817 | 1.36x slower |  |
-| jsona | 144,823 | 2.25x slower |  |
+| **kitsu-core** | **636,014** | **1x** |  |
+| devour | 518,670 | 1.23x slower |  |
+| yayson | 377,221 | 1.69x slower |  |
+| jsona | 244,372 | 2.6x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### nested-relationships
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **502,456** | **1x** |  |
-| devour | 352,019 | 1.43x slower |  |
-| yayson | 267,977 | 1.87x slower |  |
-| jsona | 150,315 | 3.34x slower |  |
+| **kitsu-core** | **815,244** | **1x** |  |
+| devour | 639,148 | 1.28x slower |  |
+| yayson | 461,720 | 1.77x slower |  |
+| jsona | 289,739 | 2.81x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### collection
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 94,722 | 1x |  |
-| devour | 102,774 | 1.09x faster |  |
-| yayson | 82,786 | 1.14x slower |  |
-| **jsona** | **160,826** | **1.7x faster** |  |
+| kitsu-core | 106,219 | 1x |  |
+| devour | 156,227 | 1.47x faster |  |
+| yayson | 163,236 | 1.54x faster |  |
+| **jsona** | **240,447** | **2.26x faster** |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### collection-includes
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 65,072 | 1x |  |
-| **devour** | **116,812** | **1.8x faster** |  |
-| yayson | 109,131 | 1.68x faster |  |
-| jsona | 70,166 | 1.08x faster |  |
+| kitsu-core | 79,769 | 1x |  |
+| devour | 174,697 | 2.19x faster |  |
+| **yayson** | **210,901** | **2.64x faster** |  |
+| jsona | 111,317 | 1.4x faster |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### patch-single
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **1,988,708** | **1x** |  |
-| devour | 1,609,990 | 1.24x slower |  |
-| yayson | 793,090 | 2.51x slower |  |
-| jsona | 746,047 | 2.67x slower |  |
+| **kitsu-core** | **4,196,289** | **1x** |  |
+| devour | 3,685,954 | 1.14x slower |  |
+| yayson | 1,571,366 | 2.67x slower |  |
+| jsona | 1,469,519 | 2.86x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### empty-relationships
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **892,946** | **1x** |  |
-| devour | 702,397 | 1.27x slower |  |
-| yayson | 623,375 | 1.43x slower |  |
-| jsona | 506,671 | 1.76x slower |  |
+| **kitsu-core** | **1,777,075** | **1x** |  |
+| devour | 1,481,483 | 1.2x slower |  |
+| yayson | 1,212,521 | 1.47x slower |  |
+| jsona | 1,032,675 | 1.72x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### few-includes
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **1,010** | **1x** |  |
-| devour | 630 | 1.6x slower |  |
-| yayson | 827 | 1.22x slower |  |
-| jsona | 288 | 3.5x slower |  |
+| **kitsu-core** | **1,230** | **1x** |  |
+| devour | 772 | 1.59x slower |  |
+| yayson | 938 | 1.31x slower |  |
+| jsona | 345 | 3.56x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### many-includes
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **532** | **1x** |  |
-| devour | 8.16 | 65.1x slower |  |
-| yayson | 43.18 | 12.31x slower |  |
-| jsona | 98.62 | 5.39x slower |  |
+| **kitsu-core** | **639** | **1x** |  |
+| devour | 12.29 | 52.03x slower |  |
+| yayson | 54.34 | 11.77x slower |  |
+| jsona | 127 | 5.05x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### complex-relationships
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **73.84** | **1x** |  |
+| **kitsu-core** | **88.48** | **1x** |  |
 | devour | timeout | — | worker exceeds 30-second limit |
-| yayson | 0.84 | 87.75x slower |  |
-| jsona | 12.28 | 6.02x slower |  |
+| yayson | 0.76 | 117x slower |  |
+| jsona | 18.01 | 4.91x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### wide-relationship
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **521** | **1x** |  |
-| devour | 5.17 | 101x slower |  |
-| yayson | 23.74 | 21.92x slower |  |
-| jsona | 86.47 | 6.02x slower |  |
+| **kitsu-core** | **678** | **1x** |  |
+| devour | 7.47 | 90.77x slower |  |
+| yayson | 31.39 | 21.59x slower |  |
+| jsona | 113 | 5.99x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### self-cycle
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **524,520** | **1x** |  |
-| devour | 387,833 | 1.35x slower |  |
-| yayson | 321,098 | 1.63x slower |  |
-| jsona | 130,314 | 4.03x slower |  |
+| **kitsu-core** | **725,336** | **1x** |  |
+| devour | 511,614 | 1.42x slower |  |
+| yayson | 422,209 | 1.72x slower |  |
+| jsona | 244,417 | 2.97x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### mutual-cycle
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **329,207** | **1x** |  |
-| devour | 221,102 | 1.49x slower |  |
-| yayson | 199,736 | 1.65x slower |  |
-| jsona | 101,171 | 3.25x slower |  |
+| **kitsu-core** | **616,091** | **1x** |  |
+| devour | 406,370 | 1.52x slower |  |
+| yayson | 342,151 | 1.8x slower |  |
+| jsona | 186,170 | 3.31x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 #### encode
@@ -229,141 +229,141 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 2,013,476 | 1x |  |
-| **devour** | **3,734,867** | **1.85x faster** |  |
-| yayson | 2,119,480 | 1.05x faster |  |
-| jsona | 2,295,049 | 1.14x faster |  |
-| ts-japi | 777,930 | 2.59x slower |  |
+| kitsu-core | 3,579,596 | 1x |  |
+| **devour** | **6,320,234** | **1.77x faster** |  |
+| yayson | 4,251,720 | 1.19x faster |  |
+| jsona | 3,496,749 | 1.02x slower |  |
+| ts-japi | 1,454,083 | 2.46x slower |  |
 
 ##### small-links-only
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 2,021,090 | 1x |  |
-| **devour** | **2,206,355** | **1.09x faster** |  |
-| yayson | 1,568,753 | 1.29x slower |  |
-| jsona | 1,940,492 | 1.04x slower |  |
-| ts-japi | 656,355 | 3.08x slower |  |
+| **kitsu-core** | **3,639,635** | **1x** |  |
+| devour | 3,598,534 | 1.01x slower |  |
+| yayson | 3,637,296 | <1.01x slower |  |
+| jsona | 3,416,344 | 1.07x slower |  |
+| ts-japi | 1,474,989 | 2.47x slower |  |
 
 ##### small-relationships
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 1,121,483 | 1x |  |
-| **devour** | **1,307,461** | **1.17x faster** |  |
-| yayson | 1,035,703 | 1.08x slower |  |
-| jsona | 1,172,011 | 1.05x faster |  |
-| ts-japi | 428,506 | 2.62x slower |  |
+| **kitsu-core** | **2,102,970** | **1x** |  |
+| devour | 2,083,237 | 1.01x slower |  |
+| yayson | 1,969,908 | 1.07x slower |  |
+| jsona | 1,741,402 | 1.21x slower |  |
+| ts-japi | 698,556 | 3.01x slower |  |
 
 ##### nested-relationships
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **2,248,864** | **1x** |  |
-| devour | 1,427,428 | 1.58x slower |  |
-| yayson | 1,098,079 | 2.05x slower |  |
-| jsona | 1,099,797 | 2.04x slower |  |
-| ts-japi | 356,001 | 6.32x slower |  |
+| **kitsu-core** | **4,213,886** | **1x** |  |
+| devour | 2,726,254 | 1.55x slower |  |
+| yayson | 2,079,873 | 2.03x slower |  |
+| jsona | 1,923,557 | 2.19x slower |  |
+| ts-japi | 705,440 | 5.97x slower |  |
 
 ##### collection
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 163,234 | 1x |  |
-| devour | 163,217 | <1.01x slower |  |
-| yayson | 242,130 | 1.48x faster |  |
-| **jsona** | **472,196** | **2.89x faster** |  |
-| ts-japi | 313,657 | 1.92x faster |  |
+| kitsu-core | 203,763 | 1x |  |
+| devour | 227,527 | 1.12x faster |  |
+| yayson | 365,208 | 1.79x faster |  |
+| **jsona** | **715,525** | **3.51x faster** |  |
+| ts-japi | 492,181 | 2.42x faster |  |
 
 ##### collection-includes
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 88,106 | 1x |  |
-| devour | 290,206 | 3.29x faster |  |
-| **yayson** | **332,484** | **3.77x faster** |  |
-| jsona | 273,618 | 3.11x faster |  |
-| ts-japi | 178,627 | 2.03x faster |  |
+| kitsu-core | 101,142 | 1x |  |
+| devour | 388,371 | 3.84x faster |  |
+| **yayson** | **526,373** | **5.2x faster** |  |
+| jsona | 496,133 | 4.91x faster |  |
+| ts-japi | 298,337 | 2.95x faster |  |
 
 ##### patch-single
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **5,439,931** | **1x** |  |
-| devour | 5,298,226 | 1.03x slower |  |
-| yayson | 2,269,454 | 2.4x slower |  |
-| jsona | 2,551,099 | 2.13x slower |  |
-| ts-japi | 774,905 | 7.02x slower |  |
+| **kitsu-core** | **10,022,969** | **1x** |  |
+| devour | 9,309,639 | 1.08x slower |  |
+| yayson | 4,683,365 | 2.14x slower |  |
+| jsona | 4,690,387 | 2.14x slower |  |
+| ts-japi | 1,536,718 | 6.52x slower |  |
 
 ##### empty-relationships
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 1,503,709 | 1x |  |
-| **devour** | **1,506,708** | **<1.01x faster** |  |
-| yayson | 1,115,969 | 1.35x slower |  |
-| jsona | 1,328,042 | 1.13x slower |  |
-| ts-japi | 512,192 | 2.94x slower |  |
+| kitsu-core | 2,506,056 | 1x |  |
+| devour | 2,439,620 | 1.03x slower |  |
+| yayson | 2,035,109 | 1.23x slower |  |
+| **jsona** | **2,560,720** | **1.02x faster** |  |
+| ts-japi | 772,687 | 3.24x slower |  |
 
 ##### few-includes
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 1,308 | 1x |  |
-| **devour** | **2,141** | **1.64x faster** |  |
-| yayson | 1,248 | 1.05x slower |  |
-| jsona | 1,130 | 1.16x slower |  |
-| ts-japi | 636 | 2.06x slower |  |
+| kitsu-core | 1,547 | 1x |  |
+| **devour** | **2,293** | **1.48x faster** |  |
+| yayson | 1,336 | 1.16x slower |  |
+| jsona | 1,516 | 1.02x slower |  |
+| ts-japi | 785 | 1.97x slower |  |
 
 ##### many-includes
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 1,085 | 1x |  |
-| **devour** | **1,484** | **1.37x faster** |  |
-| yayson | 1,309 | 1.21x faster |  |
-| jsona | 1,230 | 1.13x faster |  |
-| ts-japi | 635 | 1.71x slower |  |
+| kitsu-core | 1,765 | 1x |  |
+| **devour** | **2,235** | **1.27x faster** |  |
+| yayson | 1,381 | 1.28x slower |  |
+| jsona | 1,561 | 1.13x slower |  |
+| ts-japi | 786 | 2.25x slower |  |
 
 ##### complex-relationships
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 523 | 1x |  |
-| devour | 992 | 1.9x faster |  |
-| **yayson** | **1,090** | **2.08x faster** |  |
-| jsona | 539 | 1.03x faster |  |
-| ts-japi | 519 | 1.01x slower |  |
+| kitsu-core | 951 | 1x |  |
+| **devour** | **1,661** | **1.75x faster** |  |
+| yayson | 1,165 | 1.22x faster |  |
+| jsona | 691 | 1.38x slower |  |
+| ts-japi | 603 | 1.58x slower |  |
 
 ##### wide-relationship
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 6,034 | 1x |  |
-| **devour** | **16,460** | **2.73x faster** |  |
-| yayson | 14,654 | 2.43x faster |  |
-| jsona | 5,127 | 1.18x slower |  |
-| ts-japi | 7,217 | 1.2x faster |  |
+| kitsu-core | 10,790 | 1x |  |
+| devour | 20,516 | 1.9x faster |  |
+| **yayson** | **24,661** | **2.29x faster** |  |
+| jsona | 5,326 | 2.03x slower |  |
+| ts-japi | 7,488 | 1.44x slower |  |
 
 ##### self-cycle
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **2,632,730** | **1x** |  |
-| devour | 1,745,910 | 1.51x slower |  |
-| yayson | 1,041,262 | 2.53x slower |  |
-| jsona | 1,161,216 | 2.27x slower |  |
-| ts-japi | 369,782 | 7.12x slower |  |
+| **kitsu-core** | **4,371,525** | **1x** |  |
+| devour | 2,619,076 | 1.67x slower |  |
+| yayson | 2,046,805 | 2.14x slower |  |
+| jsona | 1,950,144 | 2.24x slower |  |
+| ts-japi | 738,397 | 5.92x slower |  |
 
 ##### mutual-cycle
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **2,201,054** | **1x** |  |
-| devour | 1,446,171 | 1.52x slower |  |
-| yayson | 1,148,755 | 1.92x slower |  |
-| jsona | 1,180,926 | 1.86x slower |  |
-| ts-japi | 501,496 | 4.39x slower |  |
+| **kitsu-core** | **4,570,632** | **1x** |  |
+| devour | 2,563,720 | 1.78x slower |  |
+| yayson | 2,065,583 | 2.21x slower |  |
+| jsona | 1,819,959 | 2.51x slower |  |
+| ts-japi | 725,875 | 6.3x slower |  |
 
 #### decode-encode
 
@@ -371,664 +371,80 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 611,800 | 1x |  |
-| **devour** | **868,812** | **1.42x faster** |  |
-| yayson | 634,459 | 1.04x faster |  |
-| jsona | 488,593 | 1.25x slower |  |
+| kitsu-core | 1,104,481 | 1x |  |
+| **devour** | **1,701,628** | **1.54x faster** |  |
+| yayson | 886,083 | 1.25x slower |  |
+| jsona | 804,780 | 1.37x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### small-links-only
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 493,622 | 1x |  |
-| **devour** | **517,857** | **1.05x faster** |  |
-| yayson | 358,474 | 1.38x slower |  |
-| jsona | 376,409 | 1.31x slower |  |
+| kitsu-core | 918,422 | 1x |  |
+| **devour** | **1,009,578** | **1.1x faster** |  |
+| yayson | 689,752 | 1.33x slower |  |
+| jsona | 719,639 | 1.28x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### small-relationships
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 203,179 | 1x |  |
-| **devour** | **211,184** | **1.04x faster** |  |
-| yayson | 169,364 | 1.2x slower |  |
-| jsona | 130,517 | 1.56x slower |  |
+| kitsu-core | 335,418 | 1x |  |
+| **devour** | **345,646** | **1.03x faster** |  |
+| yayson | 258,925 | 1.3x slower |  |
+| jsona | 190,211 | 1.76x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### nested-relationships
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **296,525** | **1x** |  |
-| devour | 250,753 | 1.18x slower |  |
-| yayson | 197,576 | 1.5x slower |  |
-| jsona | 135,309 | 2.19x slower |  |
+| **kitsu-core** | **508,613** | **1x** |  |
+| devour | 417,057 | 1.22x slower |  |
+| yayson | 307,279 | 1.66x slower |  |
+| jsona | 211,267 | 2.41x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### collection
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 50,601 | 1x |  |
-| devour | 57,841 | 1.14x faster |  |
-| yayson | 56,905 | 1.12x faster |  |
-| **jsona** | **87,056** | **1.72x faster** |  |
+| kitsu-core | 59,544 | 1x |  |
+| devour | 76,546 | 1.29x faster |  |
+| yayson | 91,533 | 1.54x faster |  |
+| **jsona** | **133,997** | **2.25x faster** |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### collection-includes
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-core | 34,542 | 1x |  |
-| devour | 70,345 | 2.04x faster |  |
-| **yayson** | **74,812** | **2.17x faster** |  |
-| jsona | 51,315 | 1.49x faster |  |
+| kitsu-core | 41,437 | 1x |  |
+| devour | 103,921 | 2.51x faster |  |
+| **yayson** | **115,045** | **2.78x faster** |  |
+| jsona | 75,587 | 1.82x faster |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### patch-single
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **1,075,693** | **1x** |  |
-| devour | 952,754 | 1.13x slower |  |
-| yayson | 577,367 | 1.86x slower |  |
-| jsona | 524,921 | 2.05x slower |  |
+| **kitsu-core** | **2,034,273** | **1x** |  |
+| devour | 1,987,260 | 1.02x slower |  |
+| yayson | 943,559 | 2.16x slower |  |
+| jsona | 874,570 | 2.33x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### empty-relationships
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **414,442** | **1x** |  |
-| devour | 379,461 | 1.09x slower |  |
-| yayson | 377,149 | 1.1x slower |  |
-| jsona | 341,562 | 1.21x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### few-includes
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **412** | **1x** |  |
-| devour | 396 | 1.04x slower |  |
-| yayson | 309 | 1.33x slower |  |
-| jsona | 199 | 2.07x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### many-includes
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **312** | **1x** |  |
-| devour | 7.89 | 39.59x slower |  |
-| yayson | 39.49 | 7.91x slower |  |
-| jsona | 69.75 | 4.48x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### complex-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **53.89** | **1x** |  |
-| devour | timeout | — | worker exceeds 30-second limit |
-| yayson | 0.83 | 64.7x slower |  |
-| jsona | 11.91 | 4.52x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### wide-relationship
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **443** | **1x** |  |
-| devour | 5.11 | 86.75x slower |  |
-| yayson | 23.88 | 18.55x slower |  |
-| jsona | 80.59 | 5.5x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### self-cycle
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **354,511** | **1x** |  |
-| devour | 278,094 | 1.27x slower |  |
-| yayson | 180,149 | 1.97x slower |  |
-| jsona | 107,906 | 3.29x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### mutual-cycle
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **242,017** | **1x** |  |
-| devour | 179,343 | 1.35x slower |  |
-| yayson | 156,363 | 1.55x slower |  |
-| jsona | 129,633 | 1.87x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-</details>
-
-<details><summary>Mocked client operations/s</summary>
-
-#### decode
-
-##### small-no-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-native | 248,337 | 1x | 1 request/operation |
-| kitsu | 70,101 | 3.54x slower | 1 request/operation |
-| **fetchja** | **257,135** | **1.04x faster** | **1 request/operation** |
-| devour | 54,204 | 4.58x slower | 1 request/operation |
-| @bjornharrtell/json-api | 219,378 | 1.13x slower | 1 request/operation |
-
-##### small-links-only
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-native | 218,114 | 1x | 1 request/operation |
-| kitsu | 59,164 | 3.69x slower | 1 request/operation |
-| **fetchja** | **234,293** | **1.07x faster** | **1 request/operation** |
-| devour | 53,756 | 4.06x slower | 1 request/operation |
-| @bjornharrtell/json-api | 198,914 | 1.1x slower | 1 request/operation |
-
-##### small-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-native | 134,390 | 1x | 1 request/operation |
-| kitsu | 45,104 | 2.98x slower | 1 request/operation |
-| fetchja | 134,717 | <1.01x faster | 1 request/operation |
-| devour | 39,547 | 3.4x slower | 1 request/operation |
-| **@bjornharrtell/json-api** | **139,190** | **1.04x faster** | **1 request/operation** |
-
-##### nested-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **197,385** | **1x** | **1 request/operation** |
-| kitsu | 51,276 | 3.85x slower | 1 request/operation |
-| fetchja | 179,322 | 1.1x slower | 1 request/operation |
-| devour | 45,669 | 4.32x slower | 1 request/operation |
-| @bjornharrtell/json-api | 143,353 | 1.38x slower | 1 request/operation |
-
-##### collection
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-native | 20,248 | 1x | 1 request/operation |
-| kitsu | 17,659 | 1.15x slower | 1 request/operation |
-| fetchja | 33,212 | 1.64x faster | 1 request/operation |
-| devour | 15,424 | 1.31x slower | 1 request/operation |
-| **@bjornharrtell/json-api** | **36,363** | **1.8x faster** | **1 request/operation** |
-
-##### collection-includes
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-native | 21,760 | 1x | 1 request/operation |
-| kitsu | 16,930 | 1.29x slower | 1 request/operation |
-| fetchja | 37,984 | 1.75x faster | 1 request/operation |
-| devour | 16,812 | 1.29x slower | 1 request/operation |
-| **@bjornharrtell/json-api** | **40,269** | **1.85x faster** | **1 request/operation** |
-
-##### patch-single
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **286,883** | **1x** | **1 request/operation** |
-| kitsu | 62,886 | 4.56x slower | 1 request/operation |
-| fetchja | 266,834 | 1.08x slower | 1 request/operation |
-| devour | 52,958 | 5.42x slower | 1 request/operation |
-| @bjornharrtell/json-api | 250,769 | 1.14x slower | 1 request/operation |
-
-##### empty-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-native | 210,478 | 1x | 1 request/operation |
-| kitsu | 56,654 | 3.72x slower | 1 request/operation |
-| **fetchja** | **223,334** | **1.06x faster** | **1 request/operation** |
-| devour | 47,470 | 4.43x slower | 1 request/operation |
-| @bjornharrtell/json-api | incorrect | — | decoded relationship cardinality differs: comments |
-
-##### few-includes
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **601** | **1x** | **1 request/operation** |
-| kitsu | 578 | 1.04x slower | 1 request/operation |
-| fetchja | 534 | 1.13x slower | 1 request/operation |
-| devour | 417 | 1.44x slower | 1 request/operation |
-| @bjornharrtell/json-api | 531 | 1.13x slower | 1 request/operation |
-
-##### many-includes
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-native | 243 | 1x | 1 request/operation |
-| **kitsu** | **244** | **<1.01x faster** | **1 request/operation** |
-| fetchja | 211 | 1.15x slower | 1 request/operation |
-| devour | 11.2 | 21.68x slower | 1 request/operation |
-| @bjornharrtell/json-api | 216 | 1.12x slower | 1 request/operation |
-
-##### complex-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **38.03** | **1x** | **1 request/operation** |
-| kitsu | 38 | <1.01x slower | 1 request/operation |
-| fetchja | 28.79 | 1.32x slower | 1 request/operation |
-| devour | timeout | — | worker exceeds 30-second limit |
-| @bjornharrtell/json-api | 29.62 | 1.28x slower | 1 request/operation |
-
-##### wide-relationship
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **274** | **1x** | **1 request/operation** |
-| kitsu | 262 | 1.04x slower | 1 request/operation |
-| fetchja | 202 | 1.36x slower | 1 request/operation |
-| devour | 6.8 | 40.23x slower | 1 request/operation |
-| @bjornharrtell/json-api | 197 | 1.39x slower | 1 request/operation |
-
-##### self-cycle
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **196,059** | **1x** | **1 request/operation** |
-| kitsu | 57,720 | 3.4x slower | 1 request/operation |
-| fetchja | 176,227 | 1.11x slower | 1 request/operation |
-| devour | 39,929 | 4.91x slower | 1 request/operation |
-| @bjornharrtell/json-api | 153,421 | 1.28x slower | 1 request/operation |
-
-##### mutual-cycle
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **130,440** | **1x** | **1 request/operation** |
-| kitsu | 44,859 | 2.91x slower | 1 request/operation |
-| fetchja | 115,684 | 1.13x slower | 1 request/operation |
-| devour | 36,063 | 3.62x slower | 1 request/operation |
-| @bjornharrtell/json-api | 116,759 | 1.12x slower | 1 request/operation |
-
-#### encode
-
-##### small-no-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **306,418** | **1x** | **1 request/operation** |
-| kitsu | 54,939 | 5.58x slower | 1 request/operation |
-| fetchja | 270,919 | 1.13x slower | 1 request/operation |
-| devour | 48,270 | 6.35x slower | 1 request/operation |
-| @bjornharrtell/json-api | 125,051 | 2.45x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### small-links-only
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **290,479** | **1x** | **1 request/operation** |
-| kitsu | 56,008 | 5.19x slower | 1 request/operation |
-| fetchja | 272,975 | 1.06x slower | 1 request/operation |
-| devour | 48,891 | 5.94x slower | 1 request/operation |
-| @bjornharrtell/json-api | 114,313 | 2.54x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### small-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **224,023** | **1x** | **1 request/operation** |
-| kitsu | 44,747 | 5.01x slower | 1 request/operation |
-| fetchja | 219,343 | 1.02x slower | 1 request/operation |
-| devour | 38,599 | 5.8x slower | 1 request/operation |
-| @bjornharrtell/json-api | 95,891 | 2.34x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### nested-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **319,945** | **1x** | **1 request/operation** |
-| kitsu | 51,238 | 6.24x slower | 1 request/operation |
-| fetchja | 253,936 | 1.26x slower | 1 request/operation |
-| devour | 44,743 | 7.15x slower | 1 request/operation |
-| @bjornharrtell/json-api | 94,493 | 3.39x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### collection
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **45,040** | **1x** | **1 request/operation** |
-| kitsu | 22,022 | 2.05x slower | 1 request/operation |
-| fetchja | unsupported | — | public client writes single resources only |
-| devour | unsupported | — | public client writes single resources only |
-| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
-
-##### collection-includes
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **24,430** | **1x** | **1 request/operation** |
-| kitsu | 14,449 | 1.69x slower | 1 request/operation |
-| fetchja | unsupported | — | public client writes single resources only |
-| devour | unsupported | — | public client writes single resources only |
-| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
-
-##### patch-single
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **382,338** | **1x** | **1 request/operation** |
-| kitsu | 58,440 | 6.54x slower | 1 request/operation |
-| fetchja | 305,925 | 1.25x slower | 1 request/operation |
-| devour | 46,144 | 8.29x slower | 1 request/operation |
-| @bjornharrtell/json-api | 130,567 | 2.93x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### empty-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **257,547** | **1x** | **1 request/operation** |
-| kitsu | 48,520 | 5.31x slower | 1 request/operation |
-| fetchja | 248,380 | 1.04x slower | 1 request/operation |
-| devour | 43,241 | 5.96x slower | 1 request/operation |
-| @bjornharrtell/json-api | 112,671 | 2.29x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### few-includes
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **576** | **1x** | **1 request/operation** |
-| kitsu | 523 | 1.1x slower | 1 request/operation |
-| fetchja | unsupported | — | public client writes single resources only |
-| devour | unsupported | — | public client writes single resources only |
-| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
-
-##### many-includes
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **439** | **1x** | **1 request/operation** |
-| kitsu | 386 | 1.14x slower | 1 request/operation |
-| fetchja | unsupported | — | public client writes single resources only |
-| devour | unsupported | — | public client writes single resources only |
-| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
-
-##### complex-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **160** | **1x** | **1 request/operation** |
-| kitsu | 152 | 1.05x slower | 1 request/operation |
-| fetchja | unsupported | — | public client writes single resources only |
-| devour | unsupported | — | public client writes single resources only |
-| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
-
-##### wide-relationship
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **1,013** | **1x** | **1 request/operation** |
-| kitsu | 1,008 | <1.01x slower | 1 request/operation |
-| fetchja | unsupported | — | public client writes single resources only |
-| devour | unsupported | — | public client writes single resources only |
-| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
-
-##### self-cycle
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **377,609** | **1x** | **1 request/operation** |
-| kitsu | 58,413 | 6.46x slower | 1 request/operation |
-| fetchja | 306,629 | 1.23x slower | 1 request/operation |
-| devour | 47,733 | 7.91x slower | 1 request/operation |
-| @bjornharrtell/json-api | 111,368 | 3.39x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### mutual-cycle
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **255,794** | **1x** | **1 request/operation** |
-| kitsu | 48,140 | 5.31x slower | 1 request/operation |
-| fetchja | 236,391 | 1.08x slower | 1 request/operation |
-| devour | 41,070 | 6.23x slower | 1 request/operation |
-| @bjornharrtell/json-api | 87,344 | 2.93x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-#### decode-encode
-
-##### small-no-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **122,654** | **1x** | **2 requests/operation** |
-| kitsu | 28,373 | 4.32x slower | 2 requests/operation |
-| fetchja | 121,636 | 1.01x slower | 2 requests/operation |
-| devour | 22,734 | 5.4x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 78,787 | 1.56x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### small-links-only
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-native | 116,712 | 1x | 2 requests/operation |
-| kitsu | 26,874 | 4.34x slower | 2 requests/operation |
-| **fetchja** | **123,266** | **1.06x faster** | **2 requests/operation** |
-| devour | 23,627 | 4.94x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 71,500 | 1.63x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### small-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-native | 79,122 | 1x | 2 requests/operation |
-| kitsu | 21,914 | 3.61x slower | 2 requests/operation |
-| **fetchja** | **79,317** | **<1.01x faster** | **2 requests/operation** |
-| devour | 19,883 | 3.98x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 52,531 | 1.51x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### nested-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **115,101** | **1x** | **2 requests/operation** |
-| kitsu | 24,577 | 4.68x slower | 2 requests/operation |
-| fetchja | 90,589 | 1.27x slower | 2 requests/operation |
-| devour | 21,751 | 5.29x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 56,978 | 2.02x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### collection
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **13,178** | **1x** | **2 requests/operation** |
-| kitsu | 9,046 | 1.46x slower | 2 requests/operation |
-| fetchja | unsupported | — | public client writes single resources only |
-| devour | unsupported | — | public client writes single resources only |
-| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
-
-##### collection-includes
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **10,897** | **1x** | **2 requests/operation** |
-| kitsu | 7,826 | 1.39x slower | 2 requests/operation |
-| fetchja | unsupported | — | public client writes single resources only |
-| devour | unsupported | — | public client writes single resources only |
-| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
-
-##### patch-single
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **153,090** | **1x** | **2 requests/operation** |
-| kitsu | 28,968 | 5.28x slower | 2 requests/operation |
-| fetchja | 132,411 | 1.16x slower | 2 requests/operation |
-| devour | 23,871 | 6.41x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 80,773 | 1.9x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### empty-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-native | 108,735 | 1x | 2 requests/operation |
-| kitsu | 25,111 | 4.33x slower | 2 requests/operation |
-| **fetchja** | **110,429** | **1.02x faster** | **2 requests/operation** |
-| devour | 21,942 | 4.96x slower | 2 requests/operation |
-| @bjornharrtell/json-api | incorrect | — | decoded relationship cardinality differs: comments |
-
-##### few-includes
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **246** | **1x** | **2 requests/operation** |
-| kitsu | 237 | 1.04x slower | 2 requests/operation |
-| fetchja | unsupported | — | public client writes single resources only |
-| devour | unsupported | — | public client writes single resources only |
-| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
-
-##### many-includes
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **151** | **1x** | **2 requests/operation** |
-| kitsu | 148 | 1.02x slower | 2 requests/operation |
-| fetchja | unsupported | — | public client writes single resources only |
-| devour | unsupported | — | public client writes single resources only |
-| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
-
-##### complex-relationships
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-native | 26.43 | 1x | 2 requests/operation |
-| **kitsu** | **26.73** | **1.01x faster** | **2 requests/operation** |
-| fetchja | unsupported | — | public client writes single resources only |
-| devour | unsupported | — | public client writes single resources only |
-| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
-
-##### wide-relationship
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-native | 203 | 1x | 2 requests/operation |
-| **kitsu** | **204** | **<1.01x faster** | **2 requests/operation** |
-| fetchja | unsupported | — | public client writes single resources only |
-| devour | unsupported | — | public client writes single resources only |
-| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
-
-##### self-cycle
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **113,524** | **1x** | **2 requests/operation** |
-| kitsu | 27,594 | 4.11x slower | 2 requests/operation |
-| fetchja | 104,258 | 1.09x slower | 2 requests/operation |
-| devour | 21,989 | 5.16x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 62,845 | 1.81x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-##### mutual-cycle
-
-| Library | Operations/s | vs kitsu-native | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-native** | **82,367** | **1x** | **2 requests/operation** |
-| kitsu | 21,340 | 3.86x slower | 2 requests/operation |
-| fetchja | 72,885 | 1.13x slower | 2 requests/operation |
-| devour | 19,884 | 4.14x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 50,488 | 1.63x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
-
-</details>
-
-### node v26\.15\.0
-
-Measured commit: `c1e0d51265f520782652db26b63d07383314704d`. Runner: linux x64, AMD EPYC 7763 64-Core Processor.
-
-Built package fingerprint: `db4230bcf5a27f7fd8b9b04f236ae2fcbf985baf56640bbd3d3046360d007e12`.
-
-Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fetchja 3\.2\.0, devour 3\.2\.0, @bjornharrtell/json-api 7\.0\.0, yayson 4\.4\.0, jsona 1\.14\.4, ts-japi 1\.12\.8.
-
-<details><summary>Codec operations/s</summary>
-
-#### decode
-
-##### small-no-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 954,897 | 1x |  |
-| **devour** | **1,185,722** | **1.24x faster** |  |
-| yayson | 576,789 | 1.66x slower |  |
-| jsona | 421,495 | 2.27x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### small-links-only
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **725,984** | **1x** |  |
-| devour | 611,794 | 1.19x slower |  |
-| yayson | 420,361 | 1.73x slower |  |
-| jsona | 403,147 | 1.8x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### small-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **240,614** | **1x** |  |
-| devour | 178,846 | 1.35x slower |  |
-| yayson | 137,278 | 1.75x slower |  |
-| jsona | 120,424 | 2x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### nested-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **291,295** | **1x** |  |
-| devour | 204,698 | 1.42x slower |  |
-| yayson | 169,488 | 1.72x slower |  |
-| jsona | 147,405 | 1.98x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### collection
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 67,631 | 1x |  |
-| devour | 52,710 | 1.28x slower |  |
-| yayson | 78,704 | 1.16x faster |  |
-| **jsona** | **118,639** | **1.75x faster** |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### collection-includes
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 44,108 | 1x |  |
-| devour | 64,406 | 1.46x faster |  |
-| **yayson** | **68,687** | **1.56x faster** |  |
-| jsona | 44,111 | <1.01x faster |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### patch-single
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **1,612,665** | **1x** |  |
-| devour | 1,448,811 | 1.11x slower |  |
-| yayson | 597,250 | 2.7x slower |  |
-| jsona | 506,150 | 3.19x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### empty-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **736,944** | **1x** |  |
-| devour | 435,273 | 1.69x slower |  |
-| yayson | 459,086 | 1.61x slower |  |
-| jsona | 356,741 | 2.07x slower |  |
+| **kitsu-core** | **706,650** | **1x** |  |
+| devour | 674,704 | 1.05x slower |  |
+| yayson | 535,827 | 1.32x slower |  |
+| jsona | 535,746 | 1.32x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### few-includes
@@ -1036,343 +452,59 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
 | **kitsu-core** | **480** | **1x** |  |
-| devour | 269 | 1.79x slower |  |
-| yayson | 325 | 1.48x slower |  |
-| jsona | 144 | 3.34x slower |  |
+| devour | 454 | 1.06x slower |  |
+| yayson | 402 | 1.2x slower |  |
+| jsona | 241 | 1.99x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### many-includes
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **203** | **1x** |  |
-| devour | 2.38 | 85.23x slower |  |
-| yayson | 12.37 | 16.39x slower |  |
-| jsona | 62.17 | 3.26x slower |  |
+| **kitsu-core** | **364** | **1x** |  |
+| devour | 12.23 | 29.74x slower |  |
+| yayson | 50.18 | 7.25x slower |  |
+| jsona | 107 | 3.4x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### complex-relationships
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **25.97** | **1x** |  |
+| **kitsu-core** | **66.79** | **1x** |  |
 | devour | timeout | — | worker exceeds 30-second limit |
-| yayson | 0.36 | 71.8x slower |  |
-| jsona | 7.69 | 3.38x slower |  |
+| yayson | 0.74 | 89.96x slower |  |
+| jsona | 16.57 | 4.03x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### wide-relationship
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **183** | **1x** |  |
-| devour | 2.02 | 90.93x slower |  |
-| yayson | 7.74 | 23.68x slower |  |
-| jsona | 49.12 | 3.73x slower |  |
+| **kitsu-core** | **570** | **1x** |  |
+| devour | 7.83 | 72.81x slower |  |
+| yayson | 31.25 | 18.25x slower |  |
+| jsona | 109 | 5.25x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### self-cycle
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **252,206** | **1x** |  |
-| devour | 168,249 | 1.5x slower |  |
-| yayson | 149,243 | 1.69x slower |  |
-| jsona | 114,594 | 2.2x slower |  |
+| **kitsu-core** | **459,772** | **1x** |  |
+| devour | 352,008 | 1.31x slower |  |
+| yayson | 286,609 | 1.6x slower |  |
+| jsona | 185,374 | 2.48x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 ##### mutual-cycle
 
 | Library | Operations/s | vs kitsu-core | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-core** | **220,032** | **1x** |  |
-| devour | 131,609 | 1.67x slower |  |
-| yayson | 122,248 | 1.8x slower |  |
-| jsona | 81,375 | 2.7x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-#### encode
-
-##### small-no-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 1,219,748 | 1x |  |
-| **devour** | **2,254,382** | **1.85x faster** |  |
-| yayson | 1,183,005 | 1.03x slower |  |
-| jsona | 1,893,472 | 1.55x faster |  |
-| ts-japi | 477,359 | 2.56x slower |  |
-
-##### small-links-only
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 1,191,420 | 1x |  |
-| devour | 1,042,040 | 1.14x slower |  |
-| yayson | 887,434 | 1.34x slower |  |
-| **jsona** | **1,805,205** | **1.52x faster** |  |
-| ts-japi | 465,358 | 2.56x slower |  |
-
-##### small-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 628,444 | 1x |  |
-| devour | 630,731 | <1.01x faster |  |
-| yayson | 538,110 | 1.17x slower |  |
-| **jsona** | **762,614** | **1.21x faster** |  |
-| ts-japi | 301,487 | 2.08x slower |  |
-
-##### nested-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **1,063,782** | **1x** |  |
-| devour | 782,140 | 1.36x slower |  |
-| yayson | 649,149 | 1.64x slower |  |
-| jsona | 917,356 | 1.16x slower |  |
-| ts-japi | 345,595 | 3.08x slower |  |
-
-##### collection
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 132,838 | 1x |  |
-| devour | 63,054 | 2.11x slower |  |
-| yayson | 152,798 | 1.15x faster |  |
-| **jsona** | **395,122** | **2.97x faster** |  |
-| ts-japi | 170,726 | 1.29x faster |  |
-
-##### collection-includes
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 50,630 | 1x |  |
-| devour | 124,569 | 2.46x faster |  |
-| yayson | 167,088 | 3.3x faster |  |
-| **jsona** | **213,934** | **4.23x faster** |  |
-| ts-japi | 99,931 | 1.97x faster |  |
-
-##### patch-single
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 3,062,227 | 1x |  |
-| **devour** | **4,369,899** | **1.43x faster** |  |
-| yayson | 1,515,940 | 2.02x slower |  |
-| jsona | 2,430,859 | 1.26x slower |  |
-| ts-japi | 535,887 | 5.71x slower |  |
-
-##### empty-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 889,946 | 1x |  |
-| devour | 673,741 | 1.32x slower |  |
-| yayson | 596,171 | 1.49x slower |  |
-| **jsona** | **902,531** | **1.01x faster** |  |
-| ts-japi | 335,175 | 2.66x slower |  |
-
-##### few-includes
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 519 | 1x |  |
-| **devour** | **660** | **1.27x faster** |  |
-| yayson | 489 | 1.06x slower |  |
-| jsona | 616 | 1.19x faster |  |
-| ts-japi | 304 | 1.71x slower |  |
-
-##### many-includes
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 424 | 1x |  |
-| devour | 721 | 1.7x faster |  |
-| yayson | 616 | 1.45x faster |  |
-| **jsona** | **764** | **1.8x faster** |  |
-| ts-japi | 206 | 2.06x slower |  |
-
-##### complex-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 223 | 1x |  |
-| **devour** | **333** | **1.5x faster** |  |
-| yayson | 246 | 1.1x faster |  |
-| jsona | 193 | 1.16x slower |  |
-| ts-japi | 163 | 1.36x slower |  |
-
-##### wide-relationship
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 2,414 | 1x |  |
-| **devour** | **16,062** | **6.65x faster** |  |
-| yayson | 4,287 | 1.78x faster |  |
-| jsona | 3,427 | 1.42x faster |  |
-| ts-japi | 9,586 | 3.97x faster |  |
-
-##### self-cycle
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **1,037,607** | **1x** |  |
-| devour | 788,236 | 1.32x slower |  |
-| yayson | 600,752 | 1.73x slower |  |
-| jsona | 937,727 | 1.11x slower |  |
-| ts-japi | 336,493 | 3.08x slower |  |
-
-##### mutual-cycle
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **1,037,837** | **1x** |  |
-| devour | 799,169 | 1.3x slower |  |
-| yayson | 619,953 | 1.67x slower |  |
-| jsona | 914,166 | 1.14x slower |  |
-| ts-japi | 316,303 | 3.28x slower |  |
-
-#### decode-encode
-
-##### small-no-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 481,081 | 1x |  |
-| **devour** | **683,608** | **1.42x faster** |  |
-| yayson | 331,004 | 1.45x slower |  |
-| jsona | 318,073 | 1.51x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### small-links-only
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **411,060** | **1x** |  |
-| devour | 353,431 | 1.16x slower |  |
-| yayson | 276,520 | 1.49x slower |  |
-| jsona | 298,401 | 1.38x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### small-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **158,154** | **1x** |  |
-| devour | 125,994 | 1.26x slower |  |
-| yayson | 93,335 | 1.69x slower |  |
-| jsona | 93,839 | 1.69x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### nested-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **212,513** | **1x** |  |
-| devour | 144,083 | 1.47x slower |  |
-| yayson | 119,239 | 1.78x slower |  |
-| jsona | 113,434 | 1.87x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### collection
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 40,234 | 1x |  |
-| devour | 26,536 | 1.52x slower |  |
-| yayson | 50,120 | 1.25x faster |  |
-| **jsona** | **74,458** | **1.85x faster** |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### collection-includes
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 21,252 | 1x |  |
-| devour | 35,546 | 1.67x faster |  |
-| **yayson** | **42,486** | **2x faster** |  |
-| jsona | 31,949 | 1.5x faster |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### patch-single
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| kitsu-core | 939,342 | 1x |  |
-| **devour** | **996,693** | **1.06x faster** |  |
-| yayson | 395,923 | 2.37x slower |  |
-| jsona | 373,653 | 2.51x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### empty-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **346,354** | **1x** |  |
-| devour | 234,401 | 1.48x slower |  |
-| yayson | 216,228 | 1.6x slower |  |
-| jsona | 207,130 | 1.67x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### few-includes
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **231** | **1x** |  |
-| devour | 175 | 1.32x slower |  |
-| yayson | 174 | 1.33x slower |  |
-| jsona | 113 | 2.04x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### many-includes
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **134** | **1x** |  |
-| devour | 2.31 | 57.93x slower |  |
-| yayson | 11.15 | 12.01x slower |  |
-| jsona | 50.68 | 2.64x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### complex-relationships
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **23.74** | **1x** |  |
-| devour | timeout | — | worker exceeds 30-second limit |
-| yayson | 0.36 | 66.25x slower |  |
-| jsona | 7.12 | 3.33x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### wide-relationship
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **181** | **1x** |  |
-| devour | 2.04 | 88.98x slower |  |
-| yayson | 7.88 | 23.01x slower |  |
-| jsona | 50.44 | 3.6x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### self-cycle
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **185,664** | **1x** |  |
-| devour | 123,052 | 1.51x slower |  |
-| yayson | 105,950 | 1.75x slower |  |
-| jsona | 94,656 | 1.96x slower |  |
-| ts-japi | unsupported | — | no public decoder |
-
-##### mutual-cycle
-
-| Library | Operations/s | vs kitsu-core | Detail |
-| --- | ---: | ---: | --- |
-| **kitsu-core** | **166,573** | **1x** |  |
-| devour | 107,228 | 1.55x slower |  |
-| yayson | 86,703 | 1.92x slower |  |
-| jsona | 69,298 | 2.4x slower |  |
+| **kitsu-core** | **404,884** | **1x** |  |
+| devour | 304,317 | 1.33x slower |  |
+| yayson | 244,134 | 1.66x slower |  |
+| jsona | 149,823 | 2.7x slower |  |
 | ts-japi | unsupported | — | no public decoder |
 
 </details>
@@ -1385,141 +517,141 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **58,212** | **1x** | **1 request/operation** |
-| kitsu | 24,561 | 2.37x slower | 1 request/operation |
-| fetchja | 48,636 | 1.2x slower | 1 request/operation |
-| devour | 21,259 | 2.74x slower | 1 request/operation |
-| @bjornharrtell/json-api | 52,477 | 1.11x slower | 1 request/operation |
+| kitsu-native | 433,615 | 1x | 1 request/operation |
+| kitsu | 72,848 | 5.95x slower | 1 request/operation |
+| **fetchja** | **438,907** | **1.01x faster** | **1 request/operation** |
+| devour | 62,237 | 6.97x slower | 1 request/operation |
+| @bjornharrtell/json-api | 424,780 | 1.02x slower | 1 request/operation |
 
 ##### small-links-only
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **50,975** | **1x** | **1 request/operation** |
-| kitsu | 24,306 | 2.1x slower | 1 request/operation |
-| fetchja | 45,646 | 1.12x slower | 1 request/operation |
-| devour | 19,853 | 2.57x slower | 1 request/operation |
-| @bjornharrtell/json-api | 50,474 | 1.01x slower | 1 request/operation |
+| kitsu-native | 375,658 | 1x | 1 request/operation |
+| kitsu | 70,898 | 5.3x slower | 1 request/operation |
+| **fetchja** | **391,867** | **1.04x faster** | **1 request/operation** |
+| devour | 66,252 | 5.67x slower | 1 request/operation |
+| @bjornharrtell/json-api | 386,069 | 1.03x faster | 1 request/operation |
 
 ##### small-relationships
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-native | 29,561 | 1x | 1 request/operation |
-| kitsu | 19,537 | 1.51x slower | 1 request/operation |
-| **fetchja** | **29,569** | **<1.01x faster** | **1 request/operation** |
-| devour | 16,108 | 1.84x slower | 1 request/operation |
-| @bjornharrtell/json-api | 29,382 | 1.01x slower | 1 request/operation |
+| **kitsu-native** | **220,154** | **1x** | **1 request/operation** |
+| kitsu | 60,255 | 3.65x slower | 1 request/operation |
+| fetchja | 201,718 | 1.09x slower | 1 request/operation |
+| devour | 52,931 | 4.16x slower | 1 request/operation |
+| @bjornharrtell/json-api | 210,884 | 1.04x slower | 1 request/operation |
 
 ##### nested-relationships
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **35,149** | **1x** | **1 request/operation** |
-| kitsu | 20,833 | 1.69x slower | 1 request/operation |
-| fetchja | 30,312 | 1.16x slower | 1 request/operation |
-| devour | 16,552 | 2.12x slower | 1 request/operation |
-| @bjornharrtell/json-api | 34,335 | 1.02x slower | 1 request/operation |
+| **kitsu-native** | **255,164** | **1x** | **1 request/operation** |
+| kitsu | 63,296 | 4.03x slower | 1 request/operation |
+| fetchja | 230,214 | 1.11x slower | 1 request/operation |
+| devour | 58,825 | 4.34x slower | 1 request/operation |
+| @bjornharrtell/json-api | 232,449 | 1.1x slower | 1 request/operation |
 
 ##### collection
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-native | 10,577 | 1x | 1 request/operation |
-| kitsu | 9,843 | 1.07x slower | 1 request/operation |
-| fetchja | 11,627 | 1.1x faster | 1 request/operation |
-| devour | 8,967 | 1.18x slower | 1 request/operation |
-| **@bjornharrtell/json-api** | **12,300** | **1.16x faster** | **1 request/operation** |
+| kitsu-native | 38,582 | 1x | 1 request/operation |
+| kitsu | 26,479 | 1.46x slower | 1 request/operation |
+| fetchja | 51,205 | 1.33x faster | 1 request/operation |
+| devour | 27,427 | 1.41x slower | 1 request/operation |
+| **@bjornharrtell/json-api** | **54,670** | **1.42x faster** | **1 request/operation** |
 
 ##### collection-includes
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-native | 9,495 | 1x | 1 request/operation |
-| kitsu | 9,100 | 1.04x slower | 1 request/operation |
-| fetchja | 10,050 | 1.06x faster | 1 request/operation |
-| devour | 9,258 | 1.03x slower | 1 request/operation |
-| **@bjornharrtell/json-api** | **11,867** | **1.25x faster** | **1 request/operation** |
+| kitsu-native | 37,132 | 1x | 1 request/operation |
+| kitsu | 24,533 | 1.51x slower | 1 request/operation |
+| fetchja | 54,448 | 1.47x faster | 1 request/operation |
+| devour | 28,975 | 1.28x slower | 1 request/operation |
+| **@bjornharrtell/json-api** | **57,699** | **1.55x faster** | **1 request/operation** |
 
 ##### patch-single
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **78,789** | **1x** | **1 request/operation** |
-| kitsu | 27,288 | 2.89x slower | 1 request/operation |
-| fetchja | 58,078 | 1.36x slower | 1 request/operation |
-| devour | 23,633 | 3.33x slower | 1 request/operation |
-| @bjornharrtell/json-api | 71,130 | 1.11x slower | 1 request/operation |
+| **kitsu-native** | **530,533** | **1x** | **1 request/operation** |
+| kitsu | 74,310 | 7.14x slower | 1 request/operation |
+| fetchja | 465,057 | 1.14x slower | 1 request/operation |
+| devour | 69,488 | 7.63x slower | 1 request/operation |
+| @bjornharrtell/json-api | 456,738 | 1.16x slower | 1 request/operation |
 
 ##### empty-relationships
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **48,351** | **1x** | **1 request/operation** |
-| kitsu | 24,556 | 1.97x slower | 1 request/operation |
-| fetchja | 44,977 | 1.08x slower | 1 request/operation |
-| devour | 18,935 | 2.55x slower | 1 request/operation |
+| kitsu-native | 382,310 | 1x | 1 request/operation |
+| kitsu | 71,062 | 5.38x slower | 1 request/operation |
+| **fetchja** | **384,312** | **1.01x faster** | **1 request/operation** |
+| devour | 61,395 | 6.23x slower | 1 request/operation |
 | @bjornharrtell/json-api | incorrect | — | decoded relationship cardinality differs: comments |
 
 ##### few-includes
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-native | 269 | 1x | 1 request/operation |
-| **kitsu** | **283** | **1.05x faster** | **1 request/operation** |
-| fetchja | 244 | 1.1x slower | 1 request/operation |
-| devour | 184 | 1.47x slower | 1 request/operation |
-| @bjornharrtell/json-api | 245 | 1.1x slower | 1 request/operation |
+| **kitsu-native** | **755** | **1x** | **1 request/operation** |
+| kitsu | 745 | 1.01x slower | 1 request/operation |
+| fetchja | 695 | 1.09x slower | 1 request/operation |
+| devour | 513 | 1.47x slower | 1 request/operation |
+| @bjornharrtell/json-api | 679 | 1.11x slower | 1 request/operation |
 
 ##### many-includes
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-native | 115 | 1x | 1 request/operation |
-| **kitsu** | **122** | **1.06x faster** | **1 request/operation** |
-| fetchja | 107 | 1.08x slower | 1 request/operation |
-| devour | 4.2 | 27.39x slower | 1 request/operation |
-| @bjornharrtell/json-api | 101 | 1.14x slower | 1 request/operation |
+| **kitsu-native** | **317** | **1x** | **1 request/operation** |
+| kitsu | 315 | 1.01x slower | 1 request/operation |
+| fetchja | 258 | 1.23x slower | 1 request/operation |
+| devour | 15.31 | 20.74x slower | 1 request/operation |
+| @bjornharrtell/json-api | 263 | 1.21x slower | 1 request/operation |
 
 ##### complex-relationships
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **17.25** | **1x** | **1 request/operation** |
-| kitsu | 17.21 | <1.01x slower | 1 request/operation |
-| fetchja | 12.66 | 1.36x slower | 1 request/operation |
+| **kitsu-native** | **47.59** | **1x** | **1 request/operation** |
+| kitsu | 47.09 | 1.01x slower | 1 request/operation |
+| fetchja | 37.86 | 1.26x slower | 1 request/operation |
 | devour | timeout | — | worker exceeds 30-second limit |
-| @bjornharrtell/json-api | 12.13 | 1.42x slower | 1 request/operation |
+| @bjornharrtell/json-api | 37.17 | 1.28x slower | 1 request/operation |
 
 ##### wide-relationship
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-native | 113 | 1x | 1 request/operation |
-| **kitsu** | **116** | **1.03x faster** | **1 request/operation** |
-| fetchja | 91.63 | 1.24x slower | 1 request/operation |
-| devour | 2.39 | 47.35x slower | 1 request/operation |
-| @bjornharrtell/json-api | 96.4 | 1.17x slower | 1 request/operation |
+| **kitsu-native** | **322** | **1x** | **1 request/operation** |
+| kitsu | 321 | <1.01x slower | 1 request/operation |
+| fetchja | 237 | 1.36x slower | 1 request/operation |
+| devour | 8.86 | 36.37x slower | 1 request/operation |
+| @bjornharrtell/json-api | 244 | 1.32x slower | 1 request/operation |
 
 ##### self-cycle
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **28,938** | **1x** | **1 request/operation** |
-| kitsu | 19,697 | 1.47x slower | 1 request/operation |
-| fetchja | 28,653 | 1.01x slower | 1 request/operation |
-| devour | 16,155 | 1.79x slower | 1 request/operation |
-| @bjornharrtell/json-api | 28,692 | 1.01x slower | 1 request/operation |
+| **kitsu-native** | **230,704** | **1x** | **1 request/operation** |
+| kitsu | 61,204 | 3.77x slower | 1 request/operation |
+| fetchja | 208,107 | 1.11x slower | 1 request/operation |
+| devour | 57,093 | 4.04x slower | 1 request/operation |
+| @bjornharrtell/json-api | 207,534 | 1.11x slower | 1 request/operation |
 
 ##### mutual-cycle
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **30,232** | **1x** | **1 request/operation** |
-| kitsu | 18,570 | 1.63x slower | 1 request/operation |
-| fetchja | 26,667 | 1.13x slower | 1 request/operation |
-| devour | 15,405 | 1.96x slower | 1 request/operation |
-| @bjornharrtell/json-api | 29,139 | 1.04x slower | 1 request/operation |
+| **kitsu-native** | **202,367** | **1x** | **1 request/operation** |
+| kitsu | 66,160 | 3.06x slower | 1 request/operation |
+| fetchja | 181,916 | 1.11x slower | 1 request/operation |
+| devour | 54,426 | 3.72x slower | 1 request/operation |
+| @bjornharrtell/json-api | 184,293 | 1.1x slower | 1 request/operation |
 
 #### encode
 
@@ -1527,48 +659,48 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **170,201** | **1x** | **1 request/operation** |
-| kitsu | 20,193 | 8.43x slower | 1 request/operation |
-| fetchja | 138,088 | 1.23x slower | 1 request/operation |
-| devour | 20,559 | 8.28x slower | 1 request/operation |
-| @bjornharrtell/json-api | 20,974 | 8.11x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **542,726** | **1x** | **1 request/operation** |
+| kitsu | 64,056 | 8.47x slower | 1 request/operation |
+| fetchja | 480,117 | 1.13x slower | 1 request/operation |
+| devour | 59,382 | 9.14x slower | 1 request/operation |
+| @bjornharrtell/json-api | 209,049 | 2.6x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### small-links-only
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **163,701** | **1x** | **1 request/operation** |
-| kitsu | 22,637 | 7.23x slower | 1 request/operation |
-| fetchja | 125,426 | 1.31x slower | 1 request/operation |
-| devour | 19,020 | 8.61x slower | 1 request/operation |
-| @bjornharrtell/json-api | 19,880 | 8.23x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **557,878** | **1x** | **1 request/operation** |
+| kitsu | 64,395 | 8.66x slower | 1 request/operation |
+| fetchja | 493,565 | 1.13x slower | 1 request/operation |
+| devour | 58,941 | 9.47x slower | 1 request/operation |
+| @bjornharrtell/json-api | 199,945 | 2.79x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### small-relationships
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **106,989** | **1x** | **1 request/operation** |
-| kitsu | 19,310 | 5.54x slower | 1 request/operation |
-| fetchja | 95,341 | 1.12x slower | 1 request/operation |
-| devour | 16,860 | 6.35x slower | 1 request/operation |
-| @bjornharrtell/json-api | 14,158 | 7.56x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **387,232** | **1x** | **1 request/operation** |
+| kitsu | 57,783 | 6.7x slower | 1 request/operation |
+| fetchja | 340,016 | 1.14x slower | 1 request/operation |
+| devour | 51,548 | 7.51x slower | 1 request/operation |
+| @bjornharrtell/json-api | 138,555 | 2.79x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### nested-relationships
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **143,706** | **1x** | **1 request/operation** |
-| kitsu | 21,289 | 6.75x slower | 1 request/operation |
-| fetchja | 117,151 | 1.23x slower | 1 request/operation |
-| devour | 17,975 | 7.99x slower | 1 request/operation |
-| @bjornharrtell/json-api | 15,481 | 9.28x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **512,939** | **1x** | **1 request/operation** |
+| kitsu | 63,198 | 8.12x slower | 1 request/operation |
+| fetchja | 409,481 | 1.25x slower | 1 request/operation |
+| devour | 54,894 | 9.34x slower | 1 request/operation |
+| @bjornharrtell/json-api | 153,986 | 3.33x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### collection
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **25,905** | **1x** | **1 request/operation** |
-| kitsu | 11,854 | 2.19x slower | 1 request/operation |
+| **kitsu-native** | **61,982** | **1x** | **1 request/operation** |
+| kitsu | 32,236 | 1.92x slower | 1 request/operation |
 | fetchja | unsupported | — | public client writes single resources only |
 | devour | unsupported | — | public client writes single resources only |
 | @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
@@ -1577,8 +709,8 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **12,921** | **1x** | **1 request/operation** |
-| kitsu | 7,971 | 1.62x slower | 1 request/operation |
+| **kitsu-native** | **31,915** | **1x** | **1 request/operation** |
+| kitsu | 20,616 | 1.55x slower | 1 request/operation |
 | fetchja | unsupported | — | public client writes single resources only |
 | devour | unsupported | — | public client writes single resources only |
 | @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
@@ -1587,28 +719,28 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **249,394** | **1x** | **1 request/operation** |
-| kitsu | 25,663 | 9.72x slower | 1 request/operation |
-| fetchja | 171,827 | 1.45x slower | 1 request/operation |
-| devour | 22,886 | 10.9x slower | 1 request/operation |
-| @bjornharrtell/json-api | 23,515 | 10.61x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **791,408** | **1x** | **1 request/operation** |
+| kitsu | 71,835 | 11.02x slower | 1 request/operation |
+| fetchja | 515,143 | 1.54x slower | 1 request/operation |
+| devour | 59,498 | 13.3x slower | 1 request/operation |
+| @bjornharrtell/json-api | 227,204 | 3.48x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### empty-relationships
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **141,320** | **1x** | **1 request/operation** |
-| kitsu | 20,952 | 6.75x slower | 1 request/operation |
-| fetchja | 124,131 | 1.14x slower | 1 request/operation |
-| devour | 18,598 | 7.6x slower | 1 request/operation |
-| @bjornharrtell/json-api | 19,515 | 7.24x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **453,867** | **1x** | **1 request/operation** |
+| kitsu | 61,100 | 7.43x slower | 1 request/operation |
+| fetchja | 412,875 | 1.1x slower | 1 request/operation |
+| devour | 54,168 | 8.38x slower | 1 request/operation |
+| @bjornharrtell/json-api | 185,076 | 2.45x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### few-includes
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **226** | **1x** | **1 request/operation** |
-| kitsu | 201 | 1.13x slower | 1 request/operation |
+| **kitsu-native** | **777** | **1x** | **1 request/operation** |
+| kitsu | 764 | 1.02x slower | 1 request/operation |
 | fetchja | unsupported | — | public client writes single resources only |
 | devour | unsupported | — | public client writes single resources only |
 | @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
@@ -1617,8 +749,8 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **218** | **1x** | **1 request/operation** |
-| kitsu | 198 | 1.1x slower | 1 request/operation |
+| **kitsu-native** | **637** | **1x** | **1 request/operation** |
+| kitsu | 605 | 1.05x slower | 1 request/operation |
 | fetchja | unsupported | — | public client writes single resources only |
 | devour | unsupported | — | public client writes single resources only |
 | @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
@@ -1627,8 +759,8 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-native | 78.4 | 1x | 1 request/operation |
-| **kitsu** | **80.46** | **1.03x faster** | **1 request/operation** |
+| **kitsu-native** | **223** | **1x** | **1 request/operation** |
+| kitsu | 205 | 1.09x slower | 1 request/operation |
 | fetchja | unsupported | — | public client writes single resources only |
 | devour | unsupported | — | public client writes single resources only |
 | @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
@@ -1637,8 +769,8 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **679** | **1x** | **1 request/operation** |
-| kitsu | 629 | 1.08x slower | 1 request/operation |
+| **kitsu-native** | **1,448** | **1x** | **1 request/operation** |
+| kitsu | 1,308 | 1.11x slower | 1 request/operation |
 | fetchja | unsupported | — | public client writes single resources only |
 | devour | unsupported | — | public client writes single resources only |
 | @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
@@ -1647,21 +779,21 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **147,458** | **1x** | **1 request/operation** |
-| kitsu | 20,934 | 7.04x slower | 1 request/operation |
-| fetchja | 113,617 | 1.3x slower | 1 request/operation |
-| devour | 18,116 | 8.14x slower | 1 request/operation |
-| @bjornharrtell/json-api | 15,101 | 9.76x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **508,993** | **1x** | **1 request/operation** |
+| kitsu | 61,895 | 8.22x slower | 1 request/operation |
+| fetchja | 417,223 | 1.22x slower | 1 request/operation |
+| devour | 53,613 | 9.49x slower | 1 request/operation |
+| @bjornharrtell/json-api | 147,790 | 3.44x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### mutual-cycle
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **144,476** | **1x** | **1 request/operation** |
-| kitsu | 21,560 | 6.7x slower | 1 request/operation |
-| fetchja | 112,153 | 1.29x slower | 1 request/operation |
-| devour | 17,654 | 8.18x slower | 1 request/operation |
-| @bjornharrtell/json-api | 14,515 | 9.95x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **505,943** | **1x** | **1 request/operation** |
+| kitsu | 63,382 | 7.98x slower | 1 request/operation |
+| fetchja | 406,093 | 1.25x slower | 1 request/operation |
+| devour | 54,692 | 9.25x slower | 1 request/operation |
+| @bjornharrtell/json-api | 138,537 | 3.65x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 #### decode-encode
 
@@ -1669,48 +801,48 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **37,169** | **1x** | **2 requests/operation** |
-| kitsu | 11,395 | 3.26x slower | 2 requests/operation |
-| fetchja | 32,186 | 1.15x slower | 2 requests/operation |
-| devour | 10,366 | 3.59x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 14,063 | 2.64x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **227,900** | **1x** | **2 requests/operation** |
+| kitsu | 34,002 | 6.7x slower | 2 requests/operation |
+| fetchja | 210,553 | 1.08x slower | 2 requests/operation |
+| devour | 30,323 | 7.52x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 133,253 | 1.71x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### small-links-only
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **33,591** | **1x** | **2 requests/operation** |
-| kitsu | 11,382 | 2.95x slower | 2 requests/operation |
-| fetchja | 30,763 | 1.09x slower | 2 requests/operation |
-| devour | 9,982 | 3.37x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 13,333 | 2.52x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **200,376** | **1x** | **2 requests/operation** |
+| kitsu | 34,926 | 5.74x slower | 2 requests/operation |
+| fetchja | 195,857 | 1.02x slower | 2 requests/operation |
+| devour | 30,175 | 6.64x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 123,245 | 1.63x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### small-relationships
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **17,996** | **1x** | **2 requests/operation** |
-| kitsu | 9,159 | 1.96x slower | 2 requests/operation |
-| fetchja | 16,986 | 1.06x slower | 2 requests/operation |
-| devour | 7,782 | 2.31x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 9,266 | 1.94x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **121,491** | **1x** | **2 requests/operation** |
+| kitsu | 27,811 | 4.37x slower | 2 requests/operation |
+| fetchja | 116,240 | 1.05x slower | 2 requests/operation |
+| devour | 26,265 | 4.63x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 78,760 | 1.54x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### nested-relationships
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **25,124** | **1x** | **2 requests/operation** |
-| kitsu | 10,129 | 2.48x slower | 2 requests/operation |
-| fetchja | 22,643 | 1.11x slower | 2 requests/operation |
-| devour | 8,594 | 2.92x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 10,638 | 2.36x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **151,106** | **1x** | **2 requests/operation** |
+| kitsu | 29,269 | 5.16x slower | 2 requests/operation |
+| fetchja | 132,370 | 1.14x slower | 2 requests/operation |
+| devour | 27,303 | 5.53x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 88,771 | 1.7x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### collection
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **6,769** | **1x** | **2 requests/operation** |
-| kitsu | 5,405 | 1.25x slower | 2 requests/operation |
+| **kitsu-native** | **21,920** | **1x** | **2 requests/operation** |
+| kitsu | 13,393 | 1.64x slower | 2 requests/operation |
 | fetchja | unsupported | — | public client writes single resources only |
 | devour | unsupported | — | public client writes single resources only |
 | @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
@@ -1719,8 +851,8 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **4,877** | **1x** | **2 requests/operation** |
-| kitsu | 4,168 | 1.17x slower | 2 requests/operation |
+| **kitsu-native** | **16,638** | **1x** | **2 requests/operation** |
+| kitsu | 10,541 | 1.58x slower | 2 requests/operation |
 | fetchja | unsupported | — | public client writes single resources only |
 | devour | unsupported | — | public client writes single resources only |
 | @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
@@ -1729,28 +861,28 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **45,159** | **1x** | **2 requests/operation** |
-| kitsu | 12,762 | 3.54x slower | 2 requests/operation |
-| fetchja | 37,478 | 1.2x slower | 2 requests/operation |
-| devour | 11,485 | 3.93x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 15,485 | 2.92x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **277,826** | **1x** | **2 requests/operation** |
+| kitsu | 34,601 | 8.03x slower | 2 requests/operation |
+| fetchja | 210,816 | 1.32x slower | 2 requests/operation |
+| devour | 29,624 | 9.38x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 143,523 | 1.94x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### empty-relationships
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **28,822** | **1x** | **2 requests/operation** |
-| kitsu | 10,875 | 2.65x slower | 2 requests/operation |
-| fetchja | 28,273 | 1.02x slower | 2 requests/operation |
-| devour | 9,410 | 3.06x slower | 2 requests/operation |
+| **kitsu-native** | **184,460** | **1x** | **2 requests/operation** |
+| kitsu | 31,015 | 5.95x slower | 2 requests/operation |
+| fetchja | 173,601 | 1.06x slower | 2 requests/operation |
+| devour | 28,496 | 6.47x slower | 2 requests/operation |
 | @bjornharrtell/json-api | incorrect | — | decoded relationship cardinality differs: comments |
 
 ##### few-includes
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **123** | **1x** | **2 requests/operation** |
-| kitsu | 120 | 1.02x slower | 2 requests/operation |
+| **kitsu-native** | **303** | **1x** | **2 requests/operation** |
+| kitsu | 300 | 1.01x slower | 2 requests/operation |
 | fetchja | unsupported | — | public client writes single resources only |
 | devour | unsupported | — | public client writes single resources only |
 | @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
@@ -1759,8 +891,8 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **72.86** | **1x** | **2 requests/operation** |
-| kitsu | 66.09 | 1.1x slower | 2 requests/operation |
+| **kitsu-native** | **189** | **1x** | **2 requests/operation** |
+| kitsu | 188 | 1.01x slower | 2 requests/operation |
 | fetchja | unsupported | — | public client writes single resources only |
 | devour | unsupported | — | public client writes single resources only |
 | @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
@@ -1769,8 +901,8 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-native | 12.55 | 1x | 2 requests/operation |
-| **kitsu** | **12.93** | **1.03x faster** | **2 requests/operation** |
+| kitsu-native | 36.45 | 1x | 2 requests/operation |
+| **kitsu** | **37.5** | **1.03x faster** | **2 requests/operation** |
 | fetchja | unsupported | — | public client writes single resources only |
 | devour | unsupported | — | public client writes single resources only |
 | @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
@@ -1779,8 +911,8 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| kitsu-native | 92.17 | 1x | 2 requests/operation |
-| **kitsu** | **95.43** | **1.04x faster** | **2 requests/operation** |
+| kitsu-native | 247 | 1x | 2 requests/operation |
+| **kitsu** | **251** | **1.02x faster** | **2 requests/operation** |
 | fetchja | unsupported | — | public client writes single resources only |
 | devour | unsupported | — | public client writes single resources only |
 | @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
@@ -1789,21 +921,889 @@ Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fe
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **23,048** | **1x** | **2 requests/operation** |
-| kitsu | 10,072 | 2.29x slower | 2 requests/operation |
-| fetchja | 20,167 | 1.14x slower | 2 requests/operation |
-| devour | 8,225 | 2.8x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 10,072 | 2.29x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **140,077** | **1x** | **2 requests/operation** |
+| kitsu | 29,901 | 4.68x slower | 2 requests/operation |
+| fetchja | 123,780 | 1.13x slower | 2 requests/operation |
+| devour | 25,709 | 5.45x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 81,344 | 1.72x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 ##### mutual-cycle
 
 | Library | Operations/s | vs kitsu-native | Detail |
 | --- | ---: | ---: | --- |
-| **kitsu-native** | **20,193** | **1x** | **2 requests/operation** |
-| kitsu | 9,622 | 2.1x slower | 2 requests/operation |
-| fetchja | 18,195 | 1.11x slower | 2 requests/operation |
-| devour | 7,914 | 2.55x slower | 2 requests/operation |
-| @bjornharrtell/json-api | 9,679 | 2.09x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+| **kitsu-native** | **134,836** | **1x** | **2 requests/operation** |
+| kitsu | 28,848 | 4.67x slower | 2 requests/operation |
+| fetchja | 115,041 | 1.17x slower | 2 requests/operation |
+| devour | 24,566 | 5.49x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 76,129 | 1.77x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+</details>
+
+### node v26\.15\.0
+
+Measured commit: `5c10121ffafe28512e018e680cae532210d60406`. Runner: linux x64, AMD EPYC 7763 64-Core Processor.
+
+Built package fingerprint: `51a1fa96460f046f74bbc6ee10dbcba37e2c775267fcf28af571c4a8d8b8e0cb`.
+
+Library versions: kitsu-core 12\.0\.0, kitsu 12\.0\.0, kitsu-native 12\.0\.0, fetchja 3\.2\.0, devour 3\.2\.0, @bjornharrtell/json-api 7\.0\.0, yayson 4\.4\.0, jsona 1\.14\.4, ts-japi 1\.12\.8.
+
+<details><summary>Codec operations/s</summary>
+
+#### decode
+
+##### small-no-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 912,357 | 1x |  |
+| **devour** | **1,194,775** | **1.31x faster** |  |
+| yayson | 577,068 | 1.58x slower |  |
+| jsona | 392,317 | 2.33x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### small-links-only
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **719,678** | **1x** |  |
+| devour | 627,531 | 1.15x slower |  |
+| yayson | 439,500 | 1.64x slower |  |
+| jsona | 391,518 | 1.84x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### small-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **233,037** | **1x** |  |
+| devour | 173,884 | 1.34x slower |  |
+| yayson | 128,627 | 1.81x slower |  |
+| jsona | 110,530 | 2.11x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### nested-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **276,226** | **1x** |  |
+| devour | 206,687 | 1.34x slower |  |
+| yayson | 154,685 | 1.79x slower |  |
+| jsona | 142,790 | 1.93x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### collection
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 66,605 | 1x |  |
+| devour | 50,454 | 1.32x slower |  |
+| yayson | 77,539 | 1.16x faster |  |
+| **jsona** | **113,303** | **1.7x faster** |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### collection-includes
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 42,646 | 1x |  |
+| devour | 59,356 | 1.39x faster |  |
+| **yayson** | **67,753** | **1.59x faster** |  |
+| jsona | 41,766 | 1.02x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### patch-single
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **1,602,228** | **1x** |  |
+| devour | 1,427,147 | 1.12x slower |  |
+| yayson | 572,672 | 2.8x slower |  |
+| jsona | 472,503 | 3.39x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### empty-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **739,126** | **1x** |  |
+| devour | 433,063 | 1.71x slower |  |
+| yayson | 428,664 | 1.72x slower |  |
+| jsona | 338,740 | 2.18x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### few-includes
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **401** | **1x** |  |
+| devour | 241 | 1.66x slower |  |
+| yayson | 275 | 1.46x slower |  |
+| jsona | 130 | 3.09x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### many-includes
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **163** | **1x** |  |
+| devour | 2.37 | 68.92x slower |  |
+| yayson | 11.95 | 13.68x slower |  |
+| jsona | 48.94 | 3.34x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### complex-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **19.98** | **1x** |  |
+| devour | timeout | — | worker exceeds 30-second limit |
+| yayson | 0.36 | 55.44x slower |  |
+| jsona | 6.26 | 3.19x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### wide-relationship
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **162** | **1x** |  |
+| devour | 2.02 | 80.39x slower |  |
+| yayson | 7.54 | 21.52x slower |  |
+| jsona | 42.74 | 3.8x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### self-cycle
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **256,472** | **1x** |  |
+| devour | 168,011 | 1.53x slower |  |
+| yayson | 144,579 | 1.77x slower |  |
+| jsona | 113,661 | 2.26x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### mutual-cycle
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **213,465** | **1x** |  |
+| devour | 126,514 | 1.69x slower |  |
+| yayson | 120,534 | 1.77x slower |  |
+| jsona | 79,185 | 2.7x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+#### encode
+
+##### small-no-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 1,168,907 | 1x |  |
+| **devour** | **2,096,393** | **1.79x faster** |  |
+| yayson | 1,153,242 | 1.01x slower |  |
+| jsona | 1,748,328 | 1.5x faster |  |
+| ts-japi | 455,916 | 2.56x slower |  |
+
+##### small-links-only
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 1,126,787 | 1x |  |
+| devour | 984,425 | 1.14x slower |  |
+| yayson | 872,000 | 1.29x slower |  |
+| **jsona** | **1,622,951** | **1.44x faster** |  |
+| ts-japi | 441,493 | 2.55x slower |  |
+
+##### small-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 609,030 | 1x |  |
+| devour | 623,976 | 1.02x faster |  |
+| yayson | 521,260 | 1.17x slower |  |
+| **jsona** | **783,730** | **1.29x faster** |  |
+| ts-japi | 269,387 | 2.26x slower |  |
+
+##### nested-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **1,019,358** | **1x** |  |
+| devour | 779,574 | 1.31x slower |  |
+| yayson | 562,684 | 1.81x slower |  |
+| jsona | 833,619 | 1.22x slower |  |
+| ts-japi | 313,903 | 3.25x slower |  |
+
+##### collection
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 129,105 | 1x |  |
+| devour | 61,703 | 2.09x slower |  |
+| yayson | 141,466 | 1.1x faster |  |
+| **jsona** | **350,032** | **2.71x faster** |  |
+| ts-japi | 161,455 | 1.25x faster |  |
+
+##### collection-includes
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 51,290 | 1x |  |
+| devour | 125,661 | 2.45x faster |  |
+| yayson | 157,471 | 3.07x faster |  |
+| **jsona** | **199,637** | **3.89x faster** |  |
+| ts-japi | 95,070 | 1.85x faster |  |
+
+##### patch-single
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 3,000,893 | 1x |  |
+| **devour** | **4,207,330** | **1.4x faster** |  |
+| yayson | 1,403,618 | 2.14x slower |  |
+| jsona | 2,196,328 | 1.37x slower |  |
+| ts-japi | 476,023 | 6.3x slower |  |
+
+##### empty-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 846,554 | 1x |  |
+| devour | 655,406 | 1.29x slower |  |
+| yayson | 551,207 | 1.54x slower |  |
+| **jsona** | **912,789** | **1.08x faster** |  |
+| ts-japi | 310,672 | 2.72x slower |  |
+
+##### few-includes
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 422 | 1x |  |
+| **devour** | **712** | **1.69x faster** |  |
+| yayson | 453 | 1.07x faster |  |
+| jsona | 657 | 1.56x faster |  |
+| ts-japi | 238 | 1.77x slower |  |
+
+##### many-includes
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 429 | 1x |  |
+| devour | 585 | 1.36x faster |  |
+| yayson | 430 | <1.01x faster |  |
+| **jsona** | **763** | **1.78x faster** |  |
+| ts-japi | 177 | 2.42x slower |  |
+
+##### complex-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 148 | 1x |  |
+| **devour** | **296** | **2x faster** |  |
+| yayson | 163 | 1.1x faster |  |
+| jsona | 165 | 1.12x faster |  |
+| ts-japi | 114 | 1.3x slower |  |
+
+##### wide-relationship
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 2,232 | 1x |  |
+| devour | 3,843 | 1.72x faster |  |
+| yayson | 3,297 | 1.48x faster |  |
+| jsona | 2,639 | 1.18x faster |  |
+| **ts-japi** | **6,365** | **2.85x faster** |  |
+
+##### self-cycle
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **1,010,344** | **1x** |  |
+| devour | 730,274 | 1.38x slower |  |
+| yayson | 560,051 | 1.8x slower |  |
+| jsona | 880,831 | 1.15x slower |  |
+| ts-japi | 306,170 | 3.3x slower |  |
+
+##### mutual-cycle
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **1,014,133** | **1x** |  |
+| devour | 735,008 | 1.38x slower |  |
+| yayson | 566,978 | 1.79x slower |  |
+| jsona | 880,361 | 1.15x slower |  |
+| ts-japi | 298,913 | 3.39x slower |  |
+
+#### decode-encode
+
+##### small-no-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 471,853 | 1x |  |
+| **devour** | **663,097** | **1.41x faster** |  |
+| yayson | 327,340 | 1.44x slower |  |
+| jsona | 305,744 | 1.54x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### small-links-only
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **395,884** | **1x** |  |
+| devour | 356,542 | 1.11x slower |  |
+| yayson | 272,292 | 1.45x slower |  |
+| jsona | 286,026 | 1.38x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### small-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **145,426** | **1x** |  |
+| devour | 121,735 | 1.19x slower |  |
+| yayson | 86,124 | 1.69x slower |  |
+| jsona | 89,506 | 1.62x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### nested-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **208,565** | **1x** |  |
+| devour | 146,710 | 1.42x slower |  |
+| yayson | 113,433 | 1.84x slower |  |
+| jsona | 108,139 | 1.93x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### collection
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 39,116 | 1x |  |
+| devour | 26,064 | 1.5x slower |  |
+| yayson | 48,617 | 1.24x faster |  |
+| **jsona** | **72,416** | **1.85x faster** |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### collection-includes
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-core | 20,115 | 1x |  |
+| devour | 35,793 | 1.78x faster |  |
+| **yayson** | **41,317** | **2.05x faster** |  |
+| jsona | 30,373 | 1.51x faster |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### patch-single
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **980,010** | **1x** |  |
+| devour | 974,075 | 1.01x slower |  |
+| yayson | 376,521 | 2.6x slower |  |
+| jsona | 368,000 | 2.66x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### empty-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **324,329** | **1x** |  |
+| devour | 229,668 | 1.41x slower |  |
+| yayson | 204,413 | 1.59x slower |  |
+| jsona | 204,778 | 1.58x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### few-includes
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **160** | **1x** |  |
+| devour | 150 | 1.07x slower |  |
+| yayson | 143 | 1.12x slower |  |
+| jsona | 100 | 1.6x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### many-includes
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **112** | **1x** |  |
+| devour | 2.3 | 48.93x slower |  |
+| yayson | 10.19 | 11.02x slower |  |
+| jsona | 41.63 | 2.7x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### complex-relationships
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **18.46** | **1x** |  |
+| devour | timeout | — | worker exceeds 30-second limit |
+| yayson | 0.35 | 52.13x slower |  |
+| jsona | 6.32 | 2.92x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### wide-relationship
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **139** | **1x** |  |
+| devour | 2.03 | 68.64x slower |  |
+| yayson | 7.27 | 19.19x slower |  |
+| jsona | 41.31 | 3.38x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### self-cycle
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **175,666** | **1x** |  |
+| devour | 123,349 | 1.42x slower |  |
+| yayson | 102,695 | 1.71x slower |  |
+| jsona | 91,794 | 1.91x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+##### mutual-cycle
+
+| Library | Operations/s | vs kitsu-core | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-core** | **161,381** | **1x** |  |
+| devour | 103,919 | 1.55x slower |  |
+| yayson | 82,924 | 1.95x slower |  |
+| jsona | 64,538 | 2.5x slower |  |
+| ts-japi | unsupported | — | no public decoder |
+
+</details>
+
+<details><summary>Mocked client operations/s</summary>
+
+#### decode
+
+##### small-no-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-native | 46,556 | 1x | 1 request/operation |
+| kitsu | 23,907 | 1.95x slower | 1 request/operation |
+| fetchja | 44,203 | 1.05x slower | 1 request/operation |
+| devour | 21,005 | 2.22x slower | 1 request/operation |
+| **@bjornharrtell/json-api** | **48,971** | **1.05x faster** | **1 request/operation** |
+
+##### small-links-only
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-native | 44,564 | 1x | 1 request/operation |
+| kitsu | 22,979 | 1.94x slower | 1 request/operation |
+| **fetchja** | **47,286** | **1.06x faster** | **1 request/operation** |
+| devour | 19,019 | 2.34x slower | 1 request/operation |
+| @bjornharrtell/json-api | 46,154 | 1.04x faster | 1 request/operation |
+
+##### small-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-native | 28,574 | 1x | 1 request/operation |
+| kitsu | 19,394 | 1.47x slower | 1 request/operation |
+| fetchja | 26,684 | 1.07x slower | 1 request/operation |
+| devour | 15,362 | 1.86x slower | 1 request/operation |
+| **@bjornharrtell/json-api** | **30,341** | **1.06x faster** | **1 request/operation** |
+
+##### nested-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **32,428** | **1x** | **1 request/operation** |
+| kitsu | 19,810 | 1.64x slower | 1 request/operation |
+| fetchja | 28,969 | 1.12x slower | 1 request/operation |
+| devour | 16,292 | 1.99x slower | 1 request/operation |
+| @bjornharrtell/json-api | 31,484 | 1.03x slower | 1 request/operation |
+
+##### collection
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-native | 10,179 | 1x | 1 request/operation |
+| kitsu | 9,765 | 1.04x slower | 1 request/operation |
+| fetchja | 10,968 | 1.08x faster | 1 request/operation |
+| devour | 8,705 | 1.17x slower | 1 request/operation |
+| **@bjornharrtell/json-api** | **12,689** | **1.25x faster** | **1 request/operation** |
+
+##### collection-includes
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-native | 9,364 | 1x | 1 request/operation |
+| kitsu | 8,942 | 1.05x slower | 1 request/operation |
+| fetchja | 9,826 | 1.05x faster | 1 request/operation |
+| devour | 8,822 | 1.06x slower | 1 request/operation |
+| **@bjornharrtell/json-api** | **11,291** | **1.21x faster** | **1 request/operation** |
+
+##### patch-single
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **69,134** | **1x** | **1 request/operation** |
+| kitsu | 26,535 | 2.61x slower | 1 request/operation |
+| fetchja | 54,325 | 1.27x slower | 1 request/operation |
+| devour | 20,848 | 3.32x slower | 1 request/operation |
+| @bjornharrtell/json-api | 65,649 | 1.05x slower | 1 request/operation |
+
+##### empty-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **48,975** | **1x** | **1 request/operation** |
+| kitsu | 23,502 | 2.08x slower | 1 request/operation |
+| fetchja | 41,449 | 1.18x slower | 1 request/operation |
+| devour | 18,773 | 2.61x slower | 1 request/operation |
+| @bjornharrtell/json-api | incorrect | — | decoded relationship cardinality differs: comments |
+
+##### few-includes
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-native | 224 | 1x | 1 request/operation |
+| **kitsu** | **240** | **1.07x faster** | **1 request/operation** |
+| fetchja | 210 | 1.07x slower | 1 request/operation |
+| devour | 164 | 1.37x slower | 1 request/operation |
+| @bjornharrtell/json-api | 214 | 1.05x slower | 1 request/operation |
+
+##### many-includes
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-native | 103 | 1x | 1 request/operation |
+| **kitsu** | **106** | **1.03x faster** | **1 request/operation** |
+| fetchja | 87.82 | 1.18x slower | 1 request/operation |
+| devour | 4.03 | 25.65x slower | 1 request/operation |
+| @bjornharrtell/json-api | 82.74 | 1.25x slower | 1 request/operation |
+
+##### complex-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-native | 15.06 | 1x | 1 request/operation |
+| **kitsu** | **15.7** | **1.04x faster** | **1 request/operation** |
+| fetchja | 11.16 | 1.35x slower | 1 request/operation |
+| devour | timeout | — | worker exceeds 30-second limit |
+| @bjornharrtell/json-api | 10.78 | 1.4x slower | 1 request/operation |
+
+##### wide-relationship
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-native | 104 | 1x | 1 request/operation |
+| **kitsu** | **108** | **1.04x faster** | **1 request/operation** |
+| fetchja | 87.81 | 1.19x slower | 1 request/operation |
+| devour | 2.38 | 43.91x slower | 1 request/operation |
+| @bjornharrtell/json-api | 82.76 | 1.26x slower | 1 request/operation |
+
+##### self-cycle
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **30,625** | **1x** | **1 request/operation** |
+| kitsu | 19,236 | 1.59x slower | 1 request/operation |
+| fetchja | 29,099 | 1.05x slower | 1 request/operation |
+| devour | 15,445 | 1.98x slower | 1 request/operation |
+| @bjornharrtell/json-api | 29,179 | 1.05x slower | 1 request/operation |
+
+##### mutual-cycle
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **27,944** | **1x** | **1 request/operation** |
+| kitsu | 17,433 | 1.6x slower | 1 request/operation |
+| fetchja | 24,910 | 1.12x slower | 1 request/operation |
+| devour | 14,841 | 1.88x slower | 1 request/operation |
+| @bjornharrtell/json-api | 26,077 | 1.07x slower | 1 request/operation |
+
+#### encode
+
+##### small-no-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **164,791** | **1x** | **1 request/operation** |
+| kitsu | 23,023 | 7.16x slower | 1 request/operation |
+| fetchja | 124,284 | 1.33x slower | 1 request/operation |
+| devour | 20,359 | 8.09x slower | 1 request/operation |
+| @bjornharrtell/json-api | 19,790 | 8.33x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### small-links-only
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **168,233** | **1x** | **1 request/operation** |
+| kitsu | 21,666 | 7.76x slower | 1 request/operation |
+| fetchja | 127,531 | 1.32x slower | 1 request/operation |
+| devour | 18,967 | 8.87x slower | 1 request/operation |
+| @bjornharrtell/json-api | 18,761 | 8.97x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### small-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **101,792** | **1x** | **1 request/operation** |
+| kitsu | 17,947 | 5.67x slower | 1 request/operation |
+| fetchja | 95,029 | 1.07x slower | 1 request/operation |
+| devour | 16,496 | 6.17x slower | 1 request/operation |
+| @bjornharrtell/json-api | 13,418 | 7.59x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### nested-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **137,062** | **1x** | **1 request/operation** |
+| kitsu | 20,839 | 6.58x slower | 1 request/operation |
+| fetchja | 108,809 | 1.26x slower | 1 request/operation |
+| devour | 17,308 | 7.92x slower | 1 request/operation |
+| @bjornharrtell/json-api | 14,177 | 9.67x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### collection
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **24,248** | **1x** | **1 request/operation** |
+| kitsu | 11,795 | 2.06x slower | 1 request/operation |
+| fetchja | unsupported | — | public client writes single resources only |
+| devour | unsupported | — | public client writes single resources only |
+| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
+
+##### collection-includes
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **12,396** | **1x** | **1 request/operation** |
+| kitsu | 7,575 | 1.64x slower | 1 request/operation |
+| fetchja | unsupported | — | public client writes single resources only |
+| devour | unsupported | — | public client writes single resources only |
+| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
+
+##### patch-single
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **225,721** | **1x** | **1 request/operation** |
+| kitsu | 24,954 | 9.05x slower | 1 request/operation |
+| fetchja | 159,061 | 1.42x slower | 1 request/operation |
+| devour | 21,630 | 10.44x slower | 1 request/operation |
+| @bjornharrtell/json-api | 23,264 | 9.7x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### empty-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **135,100** | **1x** | **1 request/operation** |
+| kitsu | 19,846 | 6.81x slower | 1 request/operation |
+| fetchja | 116,568 | 1.16x slower | 1 request/operation |
+| devour | 18,056 | 7.48x slower | 1 request/operation |
+| @bjornharrtell/json-api | 18,770 | 7.2x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### few-includes
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **201** | **1x** | **1 request/operation** |
+| kitsu | 193 | 1.04x slower | 1 request/operation |
+| fetchja | unsupported | — | public client writes single resources only |
+| devour | unsupported | — | public client writes single resources only |
+| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
+
+##### many-includes
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **181** | **1x** | **1 request/operation** |
+| kitsu | 175 | 1.03x slower | 1 request/operation |
+| fetchja | unsupported | — | public client writes single resources only |
+| devour | unsupported | — | public client writes single resources only |
+| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
+
+##### complex-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-native | 63.35 | 1x | 1 request/operation |
+| **kitsu** | **78.01** | **1.23x faster** | **1 request/operation** |
+| fetchja | unsupported | — | public client writes single resources only |
+| devour | unsupported | — | public client writes single resources only |
+| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
+
+##### wide-relationship
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **635** | **1x** | **1 request/operation** |
+| kitsu | 563 | 1.13x slower | 1 request/operation |
+| fetchja | unsupported | — | public client writes single resources only |
+| devour | unsupported | — | public client writes single resources only |
+| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
+
+##### self-cycle
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **145,254** | **1x** | **1 request/operation** |
+| kitsu | 20,709 | 7.01x slower | 1 request/operation |
+| fetchja | 113,569 | 1.28x slower | 1 request/operation |
+| devour | 18,136 | 8.01x slower | 1 request/operation |
+| @bjornharrtell/json-api | 13,798 | 10.53x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### mutual-cycle
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **131,583** | **1x** | **1 request/operation** |
+| kitsu | 20,457 | 6.43x slower | 1 request/operation |
+| fetchja | 106,567 | 1.23x slower | 1 request/operation |
+| devour | 17,304 | 7.6x slower | 1 request/operation |
+| @bjornharrtell/json-api | 13,706 | 9.6x slower | 2 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+#### decode-encode
+
+##### small-no-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **34,574** | **1x** | **2 requests/operation** |
+| kitsu | 11,641 | 2.97x slower | 2 requests/operation |
+| fetchja | 32,305 | 1.07x slower | 2 requests/operation |
+| devour | 10,019 | 3.45x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 13,549 | 2.55x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### small-links-only
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **32,588** | **1x** | **2 requests/operation** |
+| kitsu | 11,089 | 2.94x slower | 2 requests/operation |
+| fetchja | 26,756 | 1.22x slower | 2 requests/operation |
+| devour | 9,020 | 3.61x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 12,742 | 2.56x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### small-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **18,702** | **1x** | **2 requests/operation** |
+| kitsu | 9,340 | 2x slower | 2 requests/operation |
+| fetchja | 16,655 | 1.12x slower | 2 requests/operation |
+| devour | 7,778 | 2.4x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 9,120 | 2.05x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### nested-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **24,015** | **1x** | **2 requests/operation** |
+| kitsu | 9,779 | 2.46x slower | 2 requests/operation |
+| fetchja | 21,355 | 1.12x slower | 2 requests/operation |
+| devour | 8,213 | 2.92x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 10,049 | 2.39x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### collection
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **6,268** | **1x** | **2 requests/operation** |
+| kitsu | 4,973 | 1.26x slower | 2 requests/operation |
+| fetchja | unsupported | — | public client writes single resources only |
+| devour | unsupported | — | public client writes single resources only |
+| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
+
+##### collection-includes
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **4,724** | **1x** | **2 requests/operation** |
+| kitsu | 4,002 | 1.18x slower | 2 requests/operation |
+| fetchja | unsupported | — | public client writes single resources only |
+| devour | unsupported | — | public client writes single resources only |
+| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
+
+##### patch-single
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **40,681** | **1x** | **2 requests/operation** |
+| kitsu | 12,688 | 3.21x slower | 2 requests/operation |
+| fetchja | 34,112 | 1.19x slower | 2 requests/operation |
+| devour | 10,383 | 3.92x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 15,000 | 2.71x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### empty-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **28,318** | **1x** | **2 requests/operation** |
+| kitsu | 10,643 | 2.66x slower | 2 requests/operation |
+| fetchja | 26,498 | 1.07x slower | 2 requests/operation |
+| devour | 8,883 | 3.19x slower | 2 requests/operation |
+| @bjornharrtell/json-api | incorrect | — | decoded relationship cardinality differs: comments |
+
+##### few-includes
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **109** | **1x** | **2 requests/operation** |
+| kitsu | 106 | 1.04x slower | 2 requests/operation |
+| fetchja | unsupported | — | public client writes single resources only |
+| devour | unsupported | — | public client writes single resources only |
+| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
+
+##### many-includes
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **64.97** | **1x** | **2 requests/operation** |
+| kitsu | 59.27 | 1.1x slower | 2 requests/operation |
+| fetchja | unsupported | — | public client writes single resources only |
+| devour | unsupported | — | public client writes single resources only |
+| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
+
+##### complex-relationships
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-native | 11.02 | 1x | 2 requests/operation |
+| **kitsu** | **11.25** | **1.02x faster** | **2 requests/operation** |
+| fetchja | unsupported | — | public client writes single resources only |
+| devour | unsupported | — | public client writes single resources only |
+| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
+
+##### wide-relationship
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| kitsu-native | 83.5 | 1x | 2 requests/operation |
+| **kitsu** | **88.47** | **1.06x faster** | **2 requests/operation** |
+| fetchja | unsupported | — | public client writes single resources only |
+| devour | unsupported | — | public client writes single resources only |
+| @bjornharrtell/json-api | unsupported | — | public client writes single resources only |
+
+##### self-cycle
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **21,518** | **1x** | **2 requests/operation** |
+| kitsu | 9,565 | 2.25x slower | 2 requests/operation |
+| fetchja | 18,896 | 1.14x slower | 2 requests/operation |
+| devour | 8,072 | 2.67x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 9,014 | 2.39x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
+
+##### mutual-cycle
+
+| Library | Operations/s | vs kitsu-native | Detail |
+| --- | ---: | ---: | --- |
+| **kitsu-native** | **18,548** | **1x** | **2 requests/operation** |
+| kitsu | 9,248 | 2.01x slower | 2 requests/operation |
+| fetchja | 16,000 | 1.16x slower | 2 requests/operation |
+| devour | 7,425 | 2.5x slower | 2 requests/operation |
+| @bjornharrtell/json-api | 9,364 | 1.98x slower | 3 requests/operation \(automatic GET after HTTP 204 PATCH\) |
 
 </details>
 
